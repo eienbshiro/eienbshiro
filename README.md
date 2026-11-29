@@ -1,5 +1,5 @@
 <div align="center">
-<img src="profile.svg" alt="Donn Ronniel Salapong: 4th year BS Computer Science student, President of the Bedan Information Technology Society. Aspiring data scientist, analyst, and engineer." width="100%"/>
+<img src="profile1.svg" alt="Donn Ronniel Salapong: 4th year BS Computer Science student, President of the Bedan Information Technology Society. Aspiring data scientist, analyst, and engineer." width="100%"/>
 <img src="section-projects.svg" alt="(03) Projects" width="100%"/>
 <a href="https://github.com/eienbshiro/CyberSentry-Development-and-Performance-Evaluation-of-a-MAD-GAN-Network-Intrusion-Detection-System"><img src="project-01.svg" alt="01 CyberSentry" width="49%"/></a>
 <a href="https://github.com/eienbshiro/Predicting-Victory-from-Early-Game-Performance-A-Random-Forest-Analysis-of-T1-s-2024-2025-Matches"><img src="project-02.svg" alt="02 T1 Win Prediction" width="49%"/></a>
