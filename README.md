@@ -9,5 +9,5 @@
 <a href="mailto:donnsalapong@gmail.com"><img src="contact-email.svg" alt="Email" width="32%"/></a>
 <a href="https://github.com/eienbshiro"><img src="contact-github.svg" alt="GitHub" width="32%"/></a>
 <a href="https://www.linkedin.com/in/donn-ronniel-salapong-77a67a308/"><img src="contact-linkedin.svg" alt="LinkedIn" width="32%"/></a>
-<img src="footer.svg" alt="Thanks for stopping by" width="100%"/>
+<img src="footer.svg" alt="Thanks for stopping by!" width="100%"/>
 </div>
